@@ -1,0 +1,56 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const client_1 = require("@prisma/client");
+const prisma = new client_1.PrismaClient({
+    datasources: {
+        db: { url: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public' }
+    }
+});
+async function validateInvariants() {
+    console.log('\n--- 🕵️‍♂️ Validating Physical Database Invariants ---');
+    let failures = 0;
+    const matchedRidesCount = await prisma.ride.count({ where: { status: 'MATCHED' } });
+    if (matchedRidesCount > 200) {
+        console.error(`❌ INVARIANT FAILED: Created ${matchedRidesCount} MATCHED rides, but there are only 200 drivers!`);
+        failures++;
+    }
+    else {
+        console.log(`✅ Only ${matchedRidesCount}/200 legitimate MATCHED rides created. The rest went to PENDING/Conflict.`);
+    }
+    const rides = await prisma.ride.findMany({ where: { status: 'MATCHED' }, select: { driverId: true } });
+    const uniqueDriverIds = new Set(rides.map(r => r.driverId));
+    if (uniqueDriverIds.size !== matchedRidesCount) {
+        console.error(`❌ INVARIANT FAILED: Double assignment detected! ${matchedRidesCount} rides exist, but only spread across ${uniqueDriverIds.size} unique drivers.`);
+        failures++;
+    }
+    else {
+        console.log(`✅ No double assignments. ${uniqueDriverIds.size} unique drivers are assigned to exactly ${matchedRidesCount} rides.`);
+    }
+    const unavailableDriversCount = await prisma.driver.count({ where: { isAvailable: false } });
+    if (unavailableDriversCount !== uniqueDriverIds.size) {
+        console.error(`❌ INVARIANT FAILED: ${unavailableDriversCount} drivers are unavailable, but only ${uniqueDriverIds.size} active drivers actually belong to rides! Some drivers are "ghost locked".`);
+        failures++;
+    }
+    else {
+        console.log(`✅ No stuck drivers. ${unavailableDriversCount} drivers are unavailable precisely matching the ${uniqueDriverIds.size} assigned drivers.`);
+    }
+    const uniqueRiderIds = new Set((await prisma.ride.findMany({ where: { status: 'MATCHED' }, select: { riderId: true } })).map(r => r.riderId));
+    if (uniqueRiderIds.size !== matchedRidesCount) {
+        console.error(`❌ INVARIANT FAILED: A rider received double assignments! ${matchedRidesCount} matched rides exist under only ${uniqueRiderIds.size} unique riders.`);
+        failures++;
+    }
+    else {
+        console.log(`✅ No rider double-matched.`);
+    }
+    console.log('\n=======================================');
+    if (failures === 0) {
+        console.log('🎉 ALL INVARIANTS HELD TRUE UNDER HEAVY LOAD!');
+    }
+    else {
+        console.error(`🔥 ${failures} INVARIANTS FAILED.`);
+        process.exit(1);
+    }
+    await prisma.$disconnect();
+}
+validateInvariants().catch(console.error);
+//# sourceMappingURL=validate-cluster-invariants.js.map

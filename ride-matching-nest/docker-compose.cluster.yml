@@ -1,0 +1,72 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: ride_cluster_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: ride_cluster
+    ports:
+      - "5433:5432" # Changed mapping so it doesn't collide with local brew PostgreSQL
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U admin -d ride_cluster" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  nginx:
+    image: nginx:alpine
+    container_name: ride_cluster_lb
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./cluster-nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - api-1
+      - api-2
+      - api-3
+
+  api-1:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ride_cluster_api_1
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=postgresql://admin:password@db:5432/ride_cluster?schema=public
+      - JWT_SECRET=test_super_secret_that_is_at_least_32_characters_long
+      - OTEL_SDK_DISABLED=true # Disable tracing for pure DB load testing
+      - PORT=3000
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api-2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ride_cluster_api_2
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=postgresql://admin:password@db:5432/ride_cluster?schema=public
+      - JWT_SECRET=test_super_secret_that_is_at_least_32_characters_long
+      - OTEL_SDK_DISABLED=true
+      - PORT=3000
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api-3:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ride_cluster_api_3
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=postgresql://admin:password@db:5432/ride_cluster?schema=public
+      - JWT_SECRET=test_super_secret_that_is_at_least_32_characters_long
+      - OTEL_SDK_DISABLED=true
+      - PORT=3000
+    depends_on:
+      db:
+        condition: service_healthy

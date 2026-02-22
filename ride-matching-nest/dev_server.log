@@ -1,0 +1,931 @@
+
+> ride-matching-nest@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m7:54:06 PM[0m] Starting compilation in watch mode...
+
+[[90m7:54:07 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+[19:54:08.355] [32mINFO[39m (91917): [36mStarting Nest application...[39m
+    [35mcontext[39m: "NestFactory"
+[19:54:08.355] [32mINFO[39m (91917): [36mAppModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mClsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mClsCommonModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mPassportModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mJwtModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mDiscoveryModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mClsRootModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mClsPluginsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mMatchingModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mAuthModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mObservabilityModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mEventsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mDriversModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mRidesModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[19:54:08.355] [32mINFO[39m (91917): [36mRideEventsGateway subscribed to the "join:rider" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[19:54:08.355] [32mINFO[39m (91917): [36mRideEventsGateway subscribed to the "join:driver" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[19:54:08.355] [32mINFO[39m (91917): [36mRideEventsGateway subscribed to the "join:ride" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[19:54:08.355] [32mINFO[39m (91917): [36mRideEventsGateway subscribed to the "driver:ping" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[19:54:08.355] [32mINFO[39m (91917): [36mMetricsController {/metrics}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/metrics, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (91917): [36mAuthController {/auth}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/auth/login, POST} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (91917): [36mDriversController {/drivers}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/drivers, POST} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/drivers, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/drivers/available, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/drivers/:id/location, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/drivers/:id/availability, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (91917): [36mRidesController {/rides}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/rides/request, POST} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (91917): [36mMapped {/rides/:id/status, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[19:54:08.355] [32mINFO[39m (9[2J[3J[H[[90m8:18:08 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:18:08 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:28:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:18:10 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:18:10 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+[20:18:11.541] [32mINFO[39m (92480): [36mStarting Nest application...[39m
+    [35mcontext[39m: "NestFactory"
+[20:18:11.541] [32mINFO[39m (92480): [36mAppModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.541] [32mINFO[39m (92480): [36mClsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.541] [32mINFO[39m (92480): [36mClsCommonModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.541] [32mINFO[39m (92480): [36mPassportModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.541] [32mINFO[39m (92480): [36mJwtModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.541] [32mINFO[39m (92480): [36mDiscoveryModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.541] [32mINFO[39m (92480): [36mClsRootModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.541] [32mINFO[39m (92480): [36mClsPluginsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.541] [32mINFO[39m (92480): [36mMatchingModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.542] [32mINFO[39m (92480): [36mAuthModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:18:11.542] [32mINFO[39m (92480): [36mObservabilityModule dependencies initianode:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:28:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:18:12 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/app.module.ts[0m:[93m14[0m:[93m5[0m - [91merror[0m[90m TS2552: [0mCannot find name 'HealthModule'. Did you mean 'AuthModule'?
+
+[7m14[0m     HealthModule,
+[7m  [0m [91m    ~~~~~~~~~~~~[0m
+
+[[90m8:18:12 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m8:18:13 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:18:13 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:28:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:19:23 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:19:23 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:19:27 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:19:27 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:40:54 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/utils/failure-injector.ts[0m:[93m27[0m:[93m43[0m - [91merror[0m[90m TS2345: [0mArgument of type '"injectFailure"' is not assignable to parameter of type 'keyof ClsStore | undefined'.
+
+[7m27[0m         const activeFailureMode = cls.get('injectFailure');
+[7m  [0m [91m                                          ~~~~~~~~~~~~~~~[0m
+
+[[90m8:40:55 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m8:40:58 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:40:58 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+[2J[3J[H[[90m8:40:59 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:40:59 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:41:40 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:41:40 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:46:11 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:46:11 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:51:45 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:51:45 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+[20:51:47.109] [32mINFO[39m (95916): [36mStarting Nest application...[39m
+    [35mcontext[39m: "NestFactory"
+[20:51:47.109] [32mINFO[39m (95916): [36mAppModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mClsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mClsCommonModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mPassportModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mJwtModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mDiscoveryModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mHealthModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mClsRootModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mClsPluginsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mMatchingModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mAuthModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mObservabilityModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mEventsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mDriversModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mRidesModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:51:47.109] [32mINFO[39m (95916): [36mRideEventsGateway subscribed to the "join:rider" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[20:51:47.109] [32mINFO[39m (95916): [36mRideEventsGateway subscribed to the "join:driver" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[20:51:47.109] [32mINFO[39m (95916): [36mRideEventsGateway subscribed to the "join:ride" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[20:51:47.110] [32mINFO[39m (95916): [36mRideEventsGateway subscribed to the "driver:ping" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[20:51:47.110] [32mINFO[39m (95916): [36mMetricsController {/metrics}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[20:51:47.110] [32mINFO[39m (95916): [36mMapped {/metrics, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[20:51:47.110] [32mINFO[39m (95916): [36mAuthController {/auth}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[20:51:47.110] [32mINFO[39m (95916): [36mMapped {/auth/login, POST} route[39mnode:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:53:43 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:53:44 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:54:01 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:54:01 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+[20:54:02.787] [32mINFO[39m (97144): [36mStarting Nest application...[39m
+    [35mcontext[39m: "NestFactory"
+[20:54:02.787] [32mINFO[39m (97144): [36mAppModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mClsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mClsCommonModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mPassportModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mJwtModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mDiscoveryModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mHealthModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mClsRootModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mClsPluginsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mMatchingModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mAuthModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mObservabilityModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mEventsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mDriversModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mRidesModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[20:54:02.787] [32mINFO[39m (97144): [36mRideEventsGateway subscribed to the "join:rider" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[20:54:02.787] [32mINFO[39m (97144): [36mRideEventsGateway subscribed to the "join:driver" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[20:54:02.787] [32mINFO[39m (97144): [36mRideEventsGateway subscribed to the "join:ride" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[20:54:02.787] [32mINFO[39m (97144): [36mRideEventsGateway subscribed to the "driver:ping" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[20:54:02.787] [32mINFO[39m (97144): [36mMetricsController {/metrics}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[20:54:02.787] [32mINFO[39m (97144): [36mMapped {/metrics, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[20:54:02.787] [32mINFO[39m (97144): [36mAuthController {/auth}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[20:54:02.787] [32mINFO[39m (97144): [36mMapped {/auth/login, POST} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[20:54:02.787] [32mINFO[39m (97144): [36mHealthController {/}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[20:54:02.787] [32mINFO[39m (97144): [36mMapped {/health, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[20:54:02.787] [32mINFO[39m (97144): [36mMapped {/ready, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[20:54:02.787] [32mINFO[39m (97144): [36mDriversController {/drivers}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[20:54:02.788] [32mINFO[39m (97144): [36mMapped {/drivers, POST} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[20:54:02.788node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m8:54:32 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m8:54:32 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m9:15:24 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasources: {
+[7m [0m [91m    ~~~~~~~~~~~[0m
+
+[[90m9:15:25 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:16:05 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasources: {
+[7m [0m [91m    ~~~~~~~~~~~[0m
+
+[[90m9:16:05 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:16:51 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:16:51 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:17:17 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasources: {
+[7m [0m [91m    ~~~~~~~~~~~[0m
+
+[[90m9:17:17 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:22:52 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:22:52 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:23:11 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m9:23:11 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m9:24:41 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:24:41 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:25:10 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m9:25:11 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m9:25:53 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m3[0m:[93m1[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+[7m3[0m // @ts-expect-error - TS Node types conflict locally with Prisma Client overrides
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m5[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m5[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:25:53 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m9:26:38 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m3[0m:[93m1[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+[7m3[0m // @ts-expect-error - overriding local TS definitions to bypass the strict validator
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m5[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m5[0m     datasources: {
+[7m [0m [91m    ~~~~~~~~~~~[0m
+
+[[90m9:26:38 PM[0m] Found 2 errors. Watching for file changes.
+
+rno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m9:25:53 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m3[0m:[93m1[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+[7m3[0m // @ts-expect-error - TS Node types conflict locally with Prisma Client overrides
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m5[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m5[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:25:53 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m9:26:38 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m3[0m:[93m1[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+[7m3[0m // @ts-expect-error - overriding local TS definitions to bypass the strict validator
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m5[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m5[0m     datasources: {
+[7m [0m [91m    ~~~~~~~~~~~[0m
+
+[[90m9:26:38 PM[0m] Found 2 errors. Watching for file changes.
+
+irective.
+
+[7m3[0m // @ts-expect-error - TS Node types conflict locally with Prisma Client overrides
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m5[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m5[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:25:53 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m9:26:38 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m3[0m:[93m1[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+[7m3[0m // @ts-expect-error - overriding local TS definitions to bypass the strict validator
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m5[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m5[0m     datasources: {
+[7m [0m [91m    ~~~~~~~~~~~[0m
+
+[[90m9:26:38 PM[0m] Found 2 errors. Watching for file changes.
+
+er-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:16:51 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:17:17 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasources: {
+[7m [0m [91m    ~~~~~~~~~~~[0m
+
+[[90m9:17:17 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:22:52 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:22:52 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:23:11 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m9:23:11 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+[21:23:13.151] [32mINFO[39m (2166): [36mStarting Nest application...[39m
+    [35mcontext[39m: "NestFactory"
+[21:23:13.152] [32mINFO[39m (2166): [36mAppModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mClsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mClsCommonModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mPassportModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mJwtModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mDiscoveryModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mHealthModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mClsRootModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mClsPluginsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mMatchingModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mAuthModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mObservabilityModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mEventsModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mDriversModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mRidesModule dependencies initialized[39m
+    [35mcontext[39m: "InstanceLoader"
+[21:23:13.152] [32mINFO[39m (2166): [36mRideEventsGateway subscribed to the "join:rider" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[21:23:13.153] [32mINFO[39m (2166): [36mRideEventsGateway subscribed to the "join:driver" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[21:23:13.153] [32mINFO[39m (2166): [36mRideEventsGateway subscribed to the "join:ride" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[21:23:13.153] [32mINFO[39m (2166): [36mRideEventsGateway subscribed to the "driver:ping" message[39m
+    [35mcontext[39m: "WebSocketsController"
+[21:23:13.153] [32mINFO[39m (2166): [36mMetricsController {/metrics}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/metrics, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mAuthController {/auth}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/auth/login, POST} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mHealthController {/}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/health, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/ready, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mDriversController {/drivers}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/drivers, POST} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/drivers, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/drivers/available, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/drivers/:id/location, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/drivers/:id/availability, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mRidesController {/rides}:[39m
+    [35mcontext[39m: "RoutesResolver"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/request, POST} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/:id/status, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/:id/accept, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/:id/arrive, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/:id/start, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/:id/complete, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/:id/cancel, PATCH} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/:id, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/rider/:riderId, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/driver/:driverUserId/active, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mMapped {/rides/nearby-drivers, GET} route[39m
+    [35mcontext[39m: "RouterExplorer"
+[21:23:13.153] [32mINFO[39m (2166): [36mNest application successfully started[39m
+    [35mcontext[39m: "NestApplication"
+[21:23:13.153] [32mINFO[39m (2166): [36m🚀 NestJS API running on http://localhost:3001[39m
+[21:23:13.153] [32mINFO[39m (2166): [36m📊 Prometheus metrics at http://localhost:3001/metrics[39m
+[2J[3J[H[[90m9:24:41 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m4[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m4[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:24:41 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m9:25:10 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m9:25:11 PM[0m] Found 0 errors. Watching for file changes.
+
+🔭 OpenTelemetry tracing disabled (OTEL_TRACING_ENABLED=false)
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async bootstrap (/Users/mobashirsifat/Desktop/ride hailing/ride-matching-nest/src/main.ts:31:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.13.0
+[2J[3J[H[[90m9:25:53 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m3[0m:[93m1[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+[7m3[0m // @ts-expect-error - TS Node types conflict locally with Prisma Client overrides
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m5[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasourceUrl' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m5[0m     datasourceUrl: 'postgresql://admin:password@localhost:5433/ride_cluster?schema=public'
+[7m [0m [91m    ~~~~~~~~~~~~~[0m
+
+[[90m9:25:53 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m9:26:38 PM[0m] File change detected. Starting incremental compilation...
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m3[0m:[93m1[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+[7m3[0m // @ts-expect-error - overriding local TS definitions to bypass the strict validator
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/validate-cluster-invariants.ts[0m:[93m5[0m:[93m5[0m - [91merror[0m[90m TS2353: [0mObject literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+[7m5[0m     datasources: {
+[7m [0m [91m    ~~~~~~~~~~~[0m
+
+[[90m9:26:38 PM[0m] Found 2 errors. Watching for file changes.
+

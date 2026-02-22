@@ -1,0 +1,76 @@
+// Unified Prisma schema — NestJS is the single source of truth
+// PostGIS geography(Point, 4326) for spatial queries
+
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  extensions = [postgis]
+}
+
+model User {
+  id            String @id @default(cuid())
+  name          String
+  email         String @unique
+  role          Role   @default(RIDER)
+  ridesAsRider  Ride[] @relation("RiderRelation")
+  ridesAsDriver Ride[] @relation("DriverRelation")
+}
+
+enum Role {
+  RIDER
+  DRIVER
+  ADMIN
+}
+
+model Driver {
+  id             String   @id @default(cuid())
+  userId         String   @unique
+  vehicleDetails String
+  isAvailable    Boolean  @default(true)
+  lastPing       DateTime @default(now())
+  lastSeen       DateTime?
+
+  // PostGIS geography column — reads/writes via raw SQL
+  location Unsupported("geography(Point, 4326)")?
+
+  @@index([location], type: Gist)
+}
+
+model Ride {
+  id              String     @id @default(cuid())
+  idempotencyKey  String?    @unique
+  status          RideStatus @default(REQUESTED)
+  riderId         String
+  driverId        String?
+
+  // Lifecycle timestamps
+  createdAt   DateTime   @default(now())
+  matchedAt   DateTime?
+  acceptedAt  DateTime?
+  arrivedAt   DateTime?
+  startedAt   DateTime?
+  completedAt DateTime?
+  cancelledAt DateTime?
+
+  // Location snapshots (managed via raw SQL)
+  pickupLocation  Unsupported("geography(Point, 4326)")?
+  dropoffLocation Unsupported("geography(Point, 4326)")?
+
+  rider  User  @relation("RiderRelation", fields: [riderId], references: [id])
+  driver User? @relation("DriverRelation", fields: [driverId], references: [id])
+}
+
+enum RideStatus {
+  REQUESTED
+  MATCHED
+  DRIVER_ACCEPTED
+  DRIVER_ARRIVED
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
